@@ -2,13 +2,14 @@
 
 // Line Sweep Algorithm
 /*
-This approach is similar to the previous one but uses a method called the Line Sweep algorithm. It's useful for solving problems
-involving intervals.
-The Line Sweep algorithm tracks when intervals start and end. For each interval (start, end), we mark the start by increasing the count
-at start by 1 (indicating a new interval starts), and we mark the point end + 1 by decreasing its count by 1 (indicating an interval ends). 
-These changes are stored in a map, which keeps track of how many intervals start or end at each point.
-After processing all the intervals, we calculate a running total (prefix sum) over the map. This running total shows how many intervals 
-are active at any given point. The highest value of this total tells us the minimum number of groups needed to avoid overlap.
+This approach is similar to the previous one but uses a method called the Line Sweep algorithm. It's useful for solving 
+problems involving intervals.
+The Line Sweep algorithm tracks when intervals start and end. For each interval (start, end), we mark the start by 
+increasing the count at start by 1 (indicating a new interval starts), and we mark the point end + 1 by decreasing its 
+count by 1 (indicating an interval ends).These changes are stored in a map, which keeps track of how many intervals 
+start or end at each point.After processing all the intervals, we calculate a running total (prefix sum) over the map. 
+This running total shows how many intervals are active at any given point. The highest value of this total tells us 
+the minimum number of groups needed to avoid overlap.
 */
 
 class Solution {
