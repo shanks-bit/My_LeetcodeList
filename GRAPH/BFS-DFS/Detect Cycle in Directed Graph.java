@@ -72,8 +72,16 @@ class Solution {
                 }
             }
         }
-
         // if count is equal to number of nodes then there was no cycle but if it is not equal then cycle was detected
         return count != N;
     }
 }
+/*
+Feature	DFS	BFS (Kahn's Algorithm)
+Technique	            Depth First Search	        Topological Sorting
+Main data structure	    Recursion stack	            Queue
+Important variable	    inRecursion[]	            indegree[]
+Processing	            Go deep first	            Process indegree 0 first
+Cycle detection	        Back edge to active node	Processed count less than N
+Complexity	            O(V + E)	                O(V + E)
+*/
